@@ -292,6 +292,63 @@ Typical outputs: - `accuracy_frame_level.csv` - `accuracy_summary.csv` -
 
 The exact files depend on the selected mode.
 
+
+## Strong tracking baselines
+
+We compare the detector-only baseline against two established
+tracking-by-detection methods: ByteTrack and BoT-SORT.
+
+The evaluation covers all 20 Anti-UAV tracking sequences
+(24,804 frames), using an input resolution of 640, confidence
+threshold of 0.25, and IoU threshold of 0.50.
+
+These archived results use the original YOLOv11n detector
+experiment. YOLO26n experiments are separate evaluations of
+the proposed methods with a newer detector and are not included
+in this table.
+
+### Results
+
+| Method | TP | FP | FN | TN | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| YOLO-only | 19,169 | 2,236 | 3,049 | 2,197 | 0.8955 | 0.8628 | 0.8788 |
+| ByteTrack | 19,038 | 2,367 | 3,180 | 2,197 | 0.8894 | 0.8569 | 0.8728 |
+| BoT-SORT | 19,254 | 2,151 | 2,964 | 2,197 | 0.8995 | 0.8666 | **0.8827** |
+
+The size-stratified analysis covers 22,218 target-present frames.
+The 2,586 target-absent frames are excluded from size categories.
+
+### Running the experiment
+
+```bash
+python src/run_tracking_strong_baselines.py \
+    --model PATH/TO/yolo11n_best.pt \
+    --prepared-root datasets/anti_uav_tracking/prepared \
+    --raw-root datasets/anti_uav_tracking/raw/img \
+    --out-dir results/strong_tracking_baselines \
+    --imgsz 640 \
+    --device 0 \
+    --conf 0.25 \
+    --iou 0.50
+```
+
+The script evaluates YOLO-only, ByteTrack, and BoT-SORT and
+exports frame-level, summary, and target-size-stratified CSV files.
+
+### Output files
+
+- `tracking_baseline_frame_level.csv`
+- `tracking_baseline_summary.csv`
+- `tracking_baseline_by_size.csv`
+- `experiment_metadata.json`
+
+**Checkpoint provenance:** These are archived results from the
+original detector-baseline experiments. The available YOLOv11n
+checkpoint candidate is documented in the experiment metadata,
+but its identity as the exact checkpoint used for this historical
+evaluation has not been independently verified. Do not treat the
+candidate checkpoint as a verified reproduction of these results.
+
 ## ROI-call budget experiments
 
 These experiments compare policies under controlled ROI-call counts.
@@ -478,6 +535,6 @@ Citation information will be added when the associated paper or preprint and its
 
 ## License
 
-A license has not yet been specified in this draft. Add a license only
-after the authors have decided the intended code-usage and
-redistribution terms.
+No open-source license is currently provided. Public availability
+does not itself grant permission to reuse, modify, or redistribute
+the code. Please contact the authors regarding permissions.

@@ -7,3 +7,4 @@ tqdm==4.70.1
 
 # PyTorch is hardware/CUDA-specific.
 # Install a compatible torch and torchvision build separately.
+lap>=0.5.12

@@ -1,0 +1,29 @@
+{
+  "experiment": "Strong Tracking Baselines",
+  "dataset": "Anti-UAV Tracking",
+  "frames": 24804,
+  "methods": [
+    "YOLO-only",
+    "ByteTrack",
+    "BoT-SORT"
+  ],
+  "evaluation": {
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.50,
+    "image_size": 640
+  },
+  "training_checkpoint_candidate": {
+    "filename": "best.pt",
+    "architecture": "YOLOv11n",
+    "training_date": "2026-05-13",
+    "ultralytics_version": "8.4.50",
+    "epochs": 100,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "sha256": "8d03ed23f0f948e2861e6b56c69d22643bba70d3716b14747413fa82081e0c95",
+    "verified_as_evaluation_checkpoint": false
+  },
+  "evaluation_checkpoint": "Not independently verified",
+  "result_timestamp": "2026-05-15",
+  "notes": "Checkpoint candidate identified using training metadata and experiment chronology. The exact checkpoint used for tracking evaluation remains unverified."
+}
