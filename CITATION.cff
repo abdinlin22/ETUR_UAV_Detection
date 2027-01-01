@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use ETUR, please cite it using this metadata."
+type: software
+title: "ETUR: UAV Detection Research Code"
+authors:
+  - family-names: "Abdinli"
+    given-names: "Nazrin"
+version: "1.0.0"
+date-released: "2027-01-01"
+repository-code: "https://github.com/abdinlin22/ETUR_UAV_Detection"
+abstract: >-
+  ETUR is a research codebase for UAV detection and tracking.
+  It includes detector evaluation, temporal tracking,
+  uncertainty-aware refinement, region-of-interest re-detection,
+  and reproducibility analyses.
+keywords:
+  - UAV detection
+  - Object detection
+  - Visual tracking
+  - Uncertainty estimation
+  - Region-of-interest processing
+  - Edge AI

@@ -533,6 +533,12 @@ terms.
 
 Citation information will be added when the associated paper or preprint and its bibliographic details are publicly available.
 
+## Software citation
+
+Machine-readable citation metadata is provided in
+[`CITATION.cff`](CITATION.cff). The archived software release
+will also receive a permanent DOI through Zenodo.
+
 ## License
 
 No open-source license is currently provided. Public availability
