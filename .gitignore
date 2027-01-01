@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Datasets and generated outputs
+datasets/
+outputs/
+runs/
+
+# Model weights and deployment artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Logs and temporary files
+*.log
+.DS_Store
+.ipynb_checkpoints/

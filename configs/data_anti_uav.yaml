@@ -1,0 +1,8 @@
+path: .
+
+train: datasets/anti_uav_yolo/train/images
+val: datasets/anti_uav_yolo/val/images
+test: datasets/anti_uav_yolo/test/images
+
+names:
+  0: uav

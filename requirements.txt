@@ -1,0 +1,9 @@
+# ETUR research code dependencies
+ultralytics==8.4.90
+numpy==2.2.6
+pandas==2.3.3
+opencv-python==5.0.0.93
+tqdm==4.70.1
+
+# PyTorch is hardware/CUDA-specific.
+# Install a compatible torch and torchvision build separately.
